@@ -3,13 +3,13 @@
 
 > Frequency-aware SelfGNN extension for stabilizing higher-hop graph propagation in sequential recommendation.
 
-본 저장소는 **SelfGNN: Self-Supervised Graph Neural Networks for Sequential Recommendation**을 기반으로, FFT/DWT 기반의 lightweight interval adapter가 고차 graph propagation에서 발생할 수 있는 성능 저하를 완화할 수 있는지 검토한 연구 실험입니다.
+**SelfGNN: Self-Supervised Graph Neural Networks for Sequential Recommendation**을 기반으로, FFT/DWT 기반의 lightweight interval adapter가 고차 graph propagation에서 발생할 수 있는 성능 저하를 완화할 수 있는지 검토한 연구 실험입니다.
 
-본 프로젝트의 목적은 SelfGNN을 완전히 대체하는 새로운 모델을 제안하는 것이 아니라, SelfGNN의 **temporal interval representation**에 주파수 영역의 보정 신호를 추가했을 때 2-hop 및 3-hop graph propagation에서 어떤 변화가 나타나는지 분석하는 것입니다.
+본 프로젝트의 목적은 SelfGNN의 **temporal interval representation**에 주파수 영역의 보정 신호를 추가했을 때 2-hop 및 3-hop graph propagation에서 어떤 변화가 나타나는지 분석하는 것입니다.
 
 ---
 
-## 핵심 요약
+## 요약
 
 SelfGNN은 시간 구간별 short-term graph를 구성하고, GNN propagation을 통해 short-term collaborative signal을 학습합니다. 그러나 graph propagation hop을 늘리면 noise propagation 또는 representation smoothing이 발생할 수 있습니다.
 
@@ -89,7 +89,7 @@ SelfGNN은 시간 구간별 short-term graph를 구성하고, GNN propagation을
 
 그러나 3-hop setting에서는 FFT+DWT hybrid가 원본 SelfGNN 3-hop을 개선했습니다. 이는 frequency-aware interval correction이 higher-hop graph propagation에서 발생할 수 있는 degradation을 완화하는 데 도움이 될 수 있음을 보여줍니다.
 
-따라서 본 프로젝트의 핵심 주장은 다음과 같습니다.
+따라서 본 프로젝트의 주장은 다음과 같습니다.
 
 > FFT+DWT interval adapter는 SelfGNN의 모든 설정을 개선하지는 않지만, 3-hop graph propagation에서 성능 저하를 완화하고 higher-order collaborative signal을 더 안정적으로 활용할 가능성을 보여준다.
 
