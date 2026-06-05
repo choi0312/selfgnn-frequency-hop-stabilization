@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# TensorFlow checkpoints
+*.ckpt
+*.index
+*.meta
+*.data-00000-of-00001
+checkpoint
+
+# Large runtime directories
+tf_models/
+tf_history/
+Models/
+History/
+Datasets/
+data/
+raw_data/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
