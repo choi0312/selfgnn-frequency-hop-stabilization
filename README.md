@@ -27,7 +27,9 @@ SelfGNN은 시간 구간별 short-term graph를 구성하고, GNN propagation을
 
 본 프로젝트는 원본 SelfGNN의 graph propagation, sequence branch, self-augmented learning loss, ranking loss는 유지하고, **interval-level LSTM 이후, interval-level self-attention 이전**에 lightweight frequency adapter만 삽입했습니다.
 
-![Architecture](figures/figure_1_architecture.png)
+<img width="1349" height="699" alt="image" src="https://github.com/user-attachments/assets/387f69bb-093e-4c47-8e4e-2bcdb10d139c" />
+
+
 
 ---
 
